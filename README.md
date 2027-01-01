@@ -1,4 +1,4 @@
-# Lista 3 — Calculadora de Operações Comerciais
+# Lista 3 - Calculadora de Operações Comerciais
 
 Projeto escrito em **linguagem C**.
 
@@ -16,7 +16,7 @@ comum em aplicações comerciais.
 0. Sair
 
 ## Funções do programa
-`somar`, `subtrair`, `multiplicar`, `dividir`, `calcular_desconto` — todas retornam `float`.
+`somar`, `subtrair`, `multiplicar`, `dividir`, `calcular_desconto` - todas retornam `float`.
 
 ## Como compilar e rodar
 ```bash
